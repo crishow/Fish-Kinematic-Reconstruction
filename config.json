@@ -1,0 +1,17 @@
+{
+  "weights": [0.46, 0.41, 0.13],
+  "edge_threshold": 33,
+  "beta": 0.85,
+  "sampling_hz": 60,
+  "low": 0.4,
+  "high": 0.6,
+  "initial_mode": "Efficient",
+  "mte_pct": 5,
+  "control_points": 15,
+  "lambda_geo": 0.48,
+  "lambda_phy": 0.0015,
+  "grad_tol": 1e-5,
+  "relative_loss_tol": 1e-7,
+  "evaluation_cycles": 5,
+  "pose_confidence": 0.5
+}
